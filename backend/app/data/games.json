@@ -1,0 +1,1329 @@
+[
+  {
+    "id": "g001",
+    "title": "The Witcher 3: Wild Hunt",
+    "description": "Story-rich fantasy RPG hunting monsters across a vast open world.",
+    "genres": [
+      "RPG",
+      "Open World",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2015,
+    "developer": "CD Projekt Red",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g002",
+    "title": "Elden Ring",
+    "description": "Challenging open-world action RPG with optional online co-op.",
+    "genres": [
+      "Action",
+      "RPG",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2022,
+    "developer": "FromSoftware",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g003",
+    "title": "Minecraft",
+    "description": "Build, mine and survive in a blocky procedurally generated world.",
+    "genres": [
+      "Sandbox",
+      "Survival",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2011,
+    "developer": "Mojang Studios",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g004",
+    "title": "Stardew Valley",
+    "description": "Relaxing farming life sim with optional co-op.",
+    "genres": [
+      "Simulation",
+      "Indie",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2016,
+    "developer": "ConcernedApe",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g005",
+    "title": "Hades",
+    "description": "Fast roguelike escape from the underworld.",
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2020,
+    "developer": "Supergiant Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g006",
+    "title": "Celeste",
+    "description": "Precision platformer about climbing a mountain.",
+    "genres": [
+      "Platformer",
+      "Indie",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2018,
+    "developer": "Maddy Makes Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g007",
+    "title": "Portal 2",
+    "description": "Physics puzzle game with a standout co-op campaign.",
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2011,
+    "developer": "Valve",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g008",
+    "title": "Fortnite",
+    "description": "Battle royale and creative modes with building mechanics.",
+    "genres": [
+      "Battle Royale",
+      "Shooter",
+      "Sandbox"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2017,
+    "developer": "Epic Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g009",
+    "title": "Apex Legends",
+    "description": "Squad-based hero battle royale.",
+    "genres": [
+      "Battle Royale",
+      "Shooter"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2019,
+    "developer": "Respawn Entertainment",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g010",
+    "title": "Call of Duty: Mobile",
+    "description": "Mobile take on the Call of Duty multiplayer franchise.",
+    "genres": [
+      "Shooter",
+      "Battle Royale"
+    ],
+    "platforms": [
+      "Mobile"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2019,
+    "developer": "TiMi Studio Group",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g011",
+    "title": "Forza Horizon 5",
+    "description": "Open-world racing set in Mexico.",
+    "genres": [
+      "Racing",
+      "Open World",
+      "Sports"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2021,
+    "developer": "Playground Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g012",
+    "title": "Gran Turismo 7",
+    "description": "Realistic driving simulator on PlayStation.",
+    "genres": [
+      "Racing",
+      "Simulation"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2022,
+    "developer": "Polyphony Digital",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g013",
+    "title": "FIFA 23",
+    "description": "Football simulation with online and local play.",
+    "genres": [
+      "Sports",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2022,
+    "developer": "EA Sports",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g014",
+    "title": "Civilization VI",
+    "description": "Turn-based empire building across history.",
+    "genres": [
+      "Strategy",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2016,
+    "developer": "Firaxis Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g015",
+    "title": "Resident Evil 4 (2023)",
+    "description": "Survival horror remake with intense combat.",
+    "genres": [
+      "Horror",
+      "Action",
+      "Shooter"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2023,
+    "developer": "Capcom",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g016",
+    "title": "Phasmophobia",
+    "description": "Co-op ghost hunting horror.",
+    "genres": [
+      "Horror",
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2020,
+    "developer": "Kinetic Games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g017",
+    "title": "Valheim",
+    "description": "Viking survival and exploration, best with friends.",
+    "genres": [
+      "Survival",
+      "Open World",
+      "Sandbox"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2021,
+    "developer": "Iron Gate Studio",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g018",
+    "title": "It Takes Two",
+    "description": "Co-op-only adventure built around two players.",
+    "genres": [
+      "Adventure",
+      "Platformer",
+      "Puzzle"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Co-op"
+    ],
+    "release_year": 2021,
+    "developer": "Hazelight Studios",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g019",
+    "title": "Among Us",
+    "description": "Social deduction on a spaceship.",
+    "genres": [
+      "Strategy",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2018,
+    "developer": "Innersloth",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g020",
+    "title": "Monument Valley 2",
+    "description": "Beautiful illusion-based puzzles.",
+    "genres": [
+      "Puzzle",
+      "Indie"
+    ],
+    "platforms": [
+      "Mobile"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2017,
+    "developer": "ustwo games",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g021",
+    "title": "Genshin Impact",
+    "description": "Free anime-styled open-world action RPG.",
+    "genres": [
+      "RPG",
+      "Open World",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2020,
+    "developer": "miHoYo",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g022",
+    "title": "Super Mario Odyssey",
+    "description": "3D platformer for Nintendo Switch.",
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2017,
+    "developer": "Nintendo",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g023",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "description": "Open-air exploration adventure for Nintendo.",
+    "genres": [
+      "Adventure",
+      "Open World",
+      "Action"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2017,
+    "developer": "Nintendo",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g024",
+    "title": "Rocket League",
+    "description": "Soccer played with rocket-powered cars.",
+    "genres": [
+      "Sports",
+      "Racing"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2015,
+    "developer": "Psyonix",
+    "rating": null,
+    "cover_image_url": null,
+    "official_url": null
+  },
+  {
+    "id": "g025",
+    "title": "Red Dead Redemption 2",
+    "description": "A cinematic western open-world adventure focused on story, exploration and life in the American frontier.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2018,
+    "rating": 9.7,
+    "official_url": null
+  },
+  {
+    "id": "g026",
+    "title": "God of War (2018)",
+    "description": "A mythological action adventure with cinematic combat, exploration and a character-driven story.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2018,
+    "rating": 9.4,
+    "official_url": null
+  },
+  {
+    "id": "g027",
+    "title": "Horizon Forbidden West",
+    "description": "Explore a post-apocalyptic world and battle robotic creatures in this story-led action adventure.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2022,
+    "rating": 8.9,
+    "official_url": null
+  },
+  {
+    "id": "g028",
+    "title": "Ghost of Tsushima",
+    "description": "A samurai adventure featuring stealth, sword combat and exploration across a beautiful island.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2020,
+    "rating": 9.2,
+    "official_url": null
+  },
+  {
+    "id": "g029",
+    "title": "Cyberpunk 2077",
+    "description": "A futuristic role-playing game with branching quests, cybernetic upgrades and a neon open world.",
+    "genres": [
+      "RPG",
+      "Action",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2020,
+    "rating": 8.7,
+    "official_url": null
+  },
+  {
+    "id": "g030",
+    "title": "Baldur’s Gate 3",
+    "description": "A choice-driven fantasy RPG with tactical turn-based combat and cooperative adventures.",
+    "genres": [
+      "RPG",
+      "Strategy",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2023,
+    "rating": 9.7,
+    "official_url": null
+  },
+  {
+    "id": "g031",
+    "title": "Hollow Knight",
+    "description": "A hand-drawn action adventure full of exploration, challenging enemies and hidden lore.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Platformer",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2017,
+    "rating": 9.3,
+    "official_url": null
+  },
+  {
+    "id": "g032",
+    "title": "Ori and the Will of the Wisps",
+    "description": "A beautiful platform adventure built around fluid movement, puzzles and emotional storytelling.",
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2020,
+    "rating": 9.0,
+    "official_url": null
+  },
+  {
+    "id": "g033",
+    "title": "Subnautica",
+    "description": "Explore an alien ocean, gather resources and survive while uncovering underwater mysteries.",
+    "genres": [
+      "Survival",
+      "Adventure",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2018,
+    "rating": 9.0,
+    "official_url": null
+  },
+  {
+    "id": "g034",
+    "title": "No Man’s Sky",
+    "description": "Explore procedurally generated planets, build bases and travel across a vast universe.",
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Survival",
+      "Open World"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2016,
+    "rating": 8.5,
+    "official_url": null
+  },
+  {
+    "id": "g035",
+    "title": "Terraria",
+    "description": "A 2D sandbox adventure about mining, crafting, exploration and boss battles.",
+    "genres": [
+      "Sandbox",
+      "Adventure",
+      "Action",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op",
+      "Multiplayer"
+    ],
+    "release_year": 2011,
+    "rating": 9.0,
+    "official_url": null
+  },
+  {
+    "id": "g036",
+    "title": "The Sims 4",
+    "description": "A life simulation game focused on creating characters, building homes and telling stories.",
+    "genres": [
+      "Simulation",
+      "Casual"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2014,
+    "rating": 7.8,
+    "official_url": null
+  },
+  {
+    "id": "g037",
+    "title": "Dead Cells",
+    "description": "A fast-paced roguelike action platformer with evolving weapons and repeatable runs.",
+    "genres": [
+      "Action",
+      "Roguelike",
+      "Platformer",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2018,
+    "rating": 8.8,
+    "official_url": null
+  },
+  {
+    "id": "g038",
+    "title": "Slay the Spire",
+    "description": "Build a deck, plan tactical turns and climb a procedurally generated tower.",
+    "genres": [
+      "Strategy",
+      "Roguelike",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2019,
+    "rating": 9.0,
+    "official_url": null
+  },
+  {
+    "id": "g039",
+    "title": "Vampire Survivors",
+    "description": "A simple-to-learn survival game with escalating enemy waves and satisfying upgrades.",
+    "genres": [
+      "Action",
+      "Roguelike",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2022,
+    "rating": 8.7,
+    "official_url": null
+  },
+  {
+    "id": "g040",
+    "title": "League of Legends",
+    "description": "A competitive team-based strategy game where champions fight to destroy the enemy base.",
+    "genres": [
+      "Strategy",
+      "Multiplayer",
+      "Action"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2009,
+    "rating": 8.5,
+    "official_url": null
+  },
+  {
+    "id": "g041",
+    "title": "Dota 2",
+    "description": "A deep competitive multiplayer strategy game centered on team fights and tactical choices.",
+    "genres": [
+      "Strategy",
+      "Multiplayer",
+      "Action"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2013,
+    "rating": 8.8,
+    "official_url": null
+  },
+  {
+    "id": "g042",
+    "title": "Counter-Strike 2",
+    "description": "A competitive tactical shooter focused on teamwork, economy and precise gunplay.",
+    "genres": [
+      "Shooter",
+      "Multiplayer",
+      "Strategy"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2023,
+    "rating": 8.6,
+    "official_url": null
+  },
+  {
+    "id": "g043",
+    "title": "Valorant",
+    "description": "A tactical team shooter combining precise gunplay with agents and distinctive abilities.",
+    "genres": [
+      "Shooter",
+      "Strategy",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2020,
+    "rating": 8.5,
+    "official_url": null
+  },
+  {
+    "id": "g044",
+    "title": "Overwatch 2",
+    "description": "A hero-based team shooter with objective modes, role-based play and ability-driven fights.",
+    "genres": [
+      "Shooter",
+      "Action",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2022,
+    "rating": 8.0,
+    "official_url": null
+  },
+  {
+    "id": "g045",
+    "title": "Call of Duty: Warzone",
+    "description": "A large-scale online battle royale shooter built around squads, looting and survival.",
+    "genres": [
+      "Shooter",
+      "Battle Royale"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2020,
+    "rating": 8.1,
+    "official_url": null
+  },
+  {
+    "id": "g046",
+    "title": "PUBG: Battlegrounds",
+    "description": "A tactical battle royale where players loot, rotate and compete to be the last squad standing.",
+    "genres": [
+      "Shooter",
+      "Battle Royale",
+      "Survival"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2017,
+    "rating": 8.0,
+    "official_url": null
+  },
+  {
+    "id": "g047",
+    "title": "Free Fire",
+    "description": "A mobile-first battle royale with short matches, character abilities and squad play.",
+    "genres": [
+      "Shooter",
+      "Battle Royale"
+    ],
+    "platforms": [
+      "Mobile"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2017,
+    "rating": 7.9,
+    "official_url": null
+  },
+  {
+    "id": "g048",
+    "title": "Clash Royale",
+    "description": "A real-time strategy card battler built around quick duels and deck construction.",
+    "genres": [
+      "Strategy",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "Mobile"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2016,
+    "rating": 8.2,
+    "official_url": null
+  },
+  {
+    "id": "g049",
+    "title": "Pokémon GO",
+    "description": "Explore the real world to discover Pokémon, complete activities and play with others.",
+    "genres": [
+      "Adventure",
+      "Casual",
+      "RPG"
+    ],
+    "platforms": [
+      "Mobile"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2016,
+    "rating": 8.0,
+    "official_url": null
+  },
+  {
+    "id": "g050",
+    "title": "Call of Duty: Black Ops 6",
+    "description": "A first-person shooter featuring a campaign, competitive multiplayer and cooperative modes.",
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2024,
+    "rating": 8.0,
+    "official_url": null
+  },
+  {
+    "id": "g051",
+    "title": "EA Sports FC 25",
+    "description": "A football simulation featuring club teams, online matches and multiple game modes.",
+    "genres": [
+      "Sports",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2024,
+    "rating": 7.8,
+    "official_url": null
+  },
+  {
+    "id": "g052",
+    "title": "NBA 2K25",
+    "description": "A basketball simulation with team management, career progression and competitive matches.",
+    "genres": [
+      "Sports",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2024,
+    "rating": 7.6,
+    "official_url": null
+  },
+  {
+    "id": "g053",
+    "title": "Animal Crossing: New Horizons",
+    "description": "A relaxing island life simulation focused on decorating, collecting, crafting and social play.",
+    "genres": [
+      "Simulation",
+      "Casual",
+      "Adventure"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer",
+      "Co-op"
+    ],
+    "release_year": 2020,
+    "rating": 8.8,
+    "official_url": null
+  },
+  {
+    "id": "g054",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "description": "An open-world adventure with creative building, exploration and physics-based puzzles.",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Open World"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Offline",
+    "player_modes": [
+      "Single-player"
+    ],
+    "release_year": 2023,
+    "rating": 9.6,
+    "official_url": null
+  },
+  {
+    "id": "g055",
+    "title": "Super Mario Bros. Wonder",
+    "description": "A colorful side-scrolling platformer with inventive stages and cooperative play.",
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Casual"
+    ],
+    "platforms": [
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "release_year": 2023,
+    "rating": 9.0,
+    "official_url": null
+  },
+  {
+    "id": "g056",
+    "title": "Asphalt 9: Legends",
+    "description": "An arcade racing game with licensed cars, dramatic tracks and online events.",
+    "genres": [
+      "Racing",
+      "Sports"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2018,
+    "rating": 8.0,
+    "official_url": null
+  },
+  {
+    "id": "g057",
+    "title": "Stumble Guys",
+    "description": "A casual online party game featuring obstacle courses and chaotic knockout rounds.",
+    "genres": [
+      "Platformer",
+      "Casual",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2020,
+    "rating": 7.5,
+    "official_url": null
+  },
+  {
+    "id": "g058",
+    "title": "Brawlhalla",
+    "description": "A free-to-play platform fighter with quick matches and cross-platform competition.",
+    "genres": [
+      "Action",
+      "Fighting",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "online_offline": "Online",
+    "player_modes": [
+      "Multiplayer"
+    ],
+    "release_year": 2017,
+    "rating": 8.1,
+    "official_url": null
+  },
+  {
+    "id": "g059",
+    "title": "Street Fighter 6",
+    "description": "A competitive fighting game with modern controls, training tools and online battles.",
+    "genres": [
+      "Action",
+      "Fighting",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2023,
+    "rating": 8.8,
+    "official_url": null
+  },
+  {
+    "id": "g060",
+    "title": "Tekken 8",
+    "description": "A 3D fighting game with aggressive combat, character customization and online ranked matches.",
+    "genres": [
+      "Action",
+      "Fighting",
+      "Multiplayer"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "online_offline": "Both",
+    "player_modes": [
+      "Single-player",
+      "Multiplayer"
+    ],
+    "release_year": 2024,
+    "rating": 8.5,
+    "official_url": null
+  }
+]
